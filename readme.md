@@ -14,5 +14,8 @@ Extract the zip and open `index.html` in a browser. An internet connection is ne
 ## Sections
 Home, About, Services, Skills, Portfolio, Contact
 
+## Live Website
+<a href="https://frita-fre.github.io/Portfolio/">Visit My Portfolio</a>
+
 ## Contact
 firehywotfissha@gmail.com
